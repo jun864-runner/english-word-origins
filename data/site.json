@@ -1,0 +1,71 @@
+{
+  "mark": "词",
+  "kicker": "BOOK NOTES · 03",
+  "title": "英语词源典故词典",
+  "subtitle": "WORD ORIGINS",
+  "description": "一个单词就是一段小历史：从神话、圣经、战争、航海与日常生活里，找回词义为什么是今天这样。",
+  "stats": [
+    "261 条词条",
+    "A–H",
+    "10 个主题"
+  ],
+  "hero": {
+    "eyebrow": "拆书实验室 · 第 03 本",
+    "title": "单词不是背出来的，是有来历的",
+    "lead": "为什么 bankrupt 是“破产”？为什么 salary 和盐有关？这里把 261 个英语词条按字母与主题重新组织：释义、词源故事、例句，以及一张可以顺着读的知识地图。",
+    "meta": [
+      "<strong>261</strong> 条词条",
+      "<strong>A–H</strong>",
+      "<strong>10</strong> 个主题",
+      "<strong>3</strong> 遍读法"
+    ]
+  },
+  "cards": [
+    {
+      "kicker": "01 · GUIDE",
+      "title": "怎么读词源",
+      "desc": "三遍读法：先看释义，再读故事，最后回到例句。",
+      "href": "content/01-guide/01-how-to-read.md"
+    },
+    {
+      "kicker": "02 · A–Z",
+      "title": "按字母读",
+      "desc": "从 A 到 H，每天 5 个词，按字母顺序推进。",
+      "href": "content/02-entries/a.md"
+    },
+    {
+      "kicker": "03 · THEMES",
+      "title": "按主题读",
+      "desc": "神话、圣经、历史、体育、航海、法律、商业、饮食。",
+      "href": "content/04-index/02-themes.md"
+    },
+    {
+      "kicker": "04 · DICT",
+      "title": "词典速查",
+      "desc": "搜索单词、释义或词源故事，右侧直接看详情。",
+      "href": "#/dict"
+    },
+    {
+      "kicker": "05 · ALL",
+      "title": "全部词条",
+      "desc": "261 条词条总表，按字母排序，方便扫读。",
+      "href": "content/04-index/01-all-words.md"
+    },
+    {
+      "kicker": "06 · STORY",
+      "title": "故事地图",
+      "desc": "从神话到商业：词源故事的主要来源一览。",
+      "href": "content/04-index/02-themes.md"
+    }
+  ],
+  "mermaid": "flowchart LR\n  A[看到单词] --> B[释义]\n  B --> C[词源故事]\n  C --> D[例句]\n  D --> E[自己复述]\n  E --> F[记住词义]",
+  "explorer": {
+    "kind": "dict",
+    "data": "data/entries.json",
+    "title": "词典速查",
+    "desc": "共 261 条词条。搜索单词、中文释义或词源关键词，右侧查看完整故事与例句。"
+  },
+  "sidebarFoot": "基于当前可解析的 A–%s 整理<br>仅用于学习与讨论",
+  "footer": "拆书实验室 · 《英语词源典故词典》笔记 ｜ 原书版权归原作者与出版方所有 ｜ <a href=\"#/all\">全部笔记</a>",
+  "homeNote": "当前 PDF 仅覆盖 A–H，共 261 条词条；未解析到的字母没有用臆测内容补齐。"
+}

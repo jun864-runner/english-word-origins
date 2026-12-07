@@ -1,0 +1,132 @@
+{
+  "groups": [
+    {
+      "title": "开始",
+      "items": [
+        {
+          "title": "导读",
+          "path": "README.md"
+        },
+        {
+          "title": "怎么读词源",
+          "path": "content/01-guide/01-how-to-read.md"
+        },
+        {
+          "title": "词典速查",
+          "path": "#/dict",
+          "tag": "261"
+        },
+        {
+          "title": "全部笔记",
+          "path": "#/all"
+        }
+      ]
+    },
+    {
+      "title": "按字母读",
+      "items": [
+        {
+          "title": "A · 38 条",
+          "path": "content/02-entries/a.md"
+        },
+        {
+          "title": "B · 32 条",
+          "path": "content/02-entries/b.md"
+        },
+        {
+          "title": "C · 30 条",
+          "path": "content/02-entries/c.md"
+        },
+        {
+          "title": "D · 29 条",
+          "path": "content/02-entries/d.md"
+        },
+        {
+          "title": "E · 20 条",
+          "path": "content/02-entries/e.md"
+        },
+        {
+          "title": "F · 29 条",
+          "path": "content/02-entries/f.md"
+        },
+        {
+          "title": "G · 39 条",
+          "path": "content/02-entries/g.md"
+        },
+        {
+          "title": "H · 44 条",
+          "path": "content/02-entries/h.md"
+        }
+      ]
+    },
+    {
+      "title": "按主题读",
+      "items": [
+        {
+          "title": "神话传说",
+          "path": "content/03-themes/myth.md",
+          "tag": "53"
+        },
+        {
+          "title": "圣经故事",
+          "path": "content/03-themes/bible.md",
+          "tag": "7"
+        },
+        {
+          "title": "文学与历史",
+          "path": "content/03-themes/literature.md",
+          "tag": "37"
+        },
+        {
+          "title": "体育与娱乐",
+          "path": "content/03-themes/sports.md",
+          "tag": "24"
+        },
+        {
+          "title": "航海与自然",
+          "path": "content/03-themes/nature.md",
+          "tag": "51"
+        },
+        {
+          "title": "法律与政治",
+          "path": "content/03-themes/law.md",
+          "tag": "12"
+        },
+        {
+          "title": "商业与金钱",
+          "path": "content/03-themes/business.md",
+          "tag": "10"
+        },
+        {
+          "title": "饮食与生活",
+          "path": "content/03-themes/food.md",
+          "tag": "19"
+        },
+        {
+          "title": "人名与地名",
+          "path": "content/03-themes/names.md",
+          "tag": "12"
+        },
+        {
+          "title": "语言与生活",
+          "path": "content/03-themes/language.md",
+          "tag": "36"
+        }
+      ]
+    },
+    {
+      "title": "索引",
+      "items": [
+        {
+          "title": "全部词条",
+          "path": "content/04-index/01-all-words.md",
+          "tag": "261"
+        },
+        {
+          "title": "主题总览",
+          "path": "content/04-index/02-themes.md"
+        }
+      ]
+    }
+  ]
+}
